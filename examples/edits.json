@@ -1,0 +1,16 @@
+[
+  {
+    "id": "P1.S1",
+    "source": "input.md, paragraph 1, sentence 1",
+    "before": "At 20 °C, the results suggests that drift may decrease in coated samples [4].",
+    "edits": [
+      {"old": "results suggests", "new": "results suggest", "kind": "agreement", "reason": "The plural subject results takes suggest."}
+    ]
+  },
+  {
+    "id": "P1.S2",
+    "source": "input.md, paragraph 1, sentence 2",
+    "before": "No change was detected in uncoated samples (Fig. 2).",
+    "edits": []
+  }
+]
